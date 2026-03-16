@@ -148,6 +148,6 @@ if __name__ == "__main__":
 
         # 4. 其它打包任务
         # pack_code(conf)
-        pack_skills(conf, BASE_DIR, pack_directory, save_config)
+        pack_skills()
 
     print("\n所有任务执行完毕。")
