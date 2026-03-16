@@ -1,0 +1,43 @@
+/* =========================================
+   系统设置视图 (Settings View) 专属样式
+   =========================================
+*/
+
+.settings-view {
+    display: none; 
+    flex-direction: column; 
+    min-height: 300px;
+}
+
+.settings-section {
+    margin-bottom: 15px; 
+    padding-bottom: 15px; 
+    border-bottom: 2px dashed var(--comic-black);
+}
+
+.settings-title {
+    font-weight: bold; 
+    font-size: 14px; 
+    margin-bottom: 8px;
+}
+
+.settings-radio-group {
+    display: flex; gap: 15px; font-size: 13px; padding-left: 5px;
+}
+
+.settings-checkbox-label {
+    display: flex; align-items: center; gap: 8px; font-weight: bold; font-size: 14px; cursor: pointer;
+}
+
+.settings-checkbox-label input[type="radio"],
+.settings-checkbox-label input[type="checkbox"] {
+    width: 18px; height: 18px; accent-color: var(--comic-purple); cursor: pointer;
+}
+
+.settings-btn-special {
+    margin-bottom: 10px; border-color: var(--comic-purple); color: var(--comic-purple);
+}
+
+.settings-status-text {
+    text-align: center; font-size: 12px; font-weight: bold; margin-top: 10px; margin-bottom: 20px;
+}

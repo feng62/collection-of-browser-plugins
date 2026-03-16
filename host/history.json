@@ -1,0 +1,544 @@
+[
+  {
+    "path": "D:\\Project\\collection-of-browser-plugins\\collection-of-browser-plugins",
+    "exts": [
+      ".json",
+      ".py",
+      ".bat",
+      ".js",
+      ".css",
+      ".ts"
+    ],
+    "ignores": [
+      ".idea",
+      ".vscode",
+      "__pycache__",
+      "coverage",
+      "docs",
+      "node_modules",
+      "resources",
+      "skills"
+    ],
+    "ignore_files": [
+      "controller/BIMImageProcessController.java",
+      "controller/ProgressWeekRecordController.java",
+      "controller/WeekRecordItemController.java",
+      "entity/WeekRecord.java",
+      "entity/WeekRecordDoc.java",
+      "entity/WeekRecordItem.java",
+      "mapper/WeekRecordDocMapper.java",
+      "mapper/WeekRecordItemMapper.java",
+      "mapper/WeekRecordMapper.java",
+      "pojo/request/WeekRecordRequest.java",
+      "pojo/request/WeekRecordItemRequest.java",
+      "pojo/response/WeekRecordItemVo.java",
+      "pojo/response/WeekRecordDetailVO.java",
+      "service/WeekRecordService.java",
+      "service/WeekRecordItemService.java",
+      "service/WeekRecordDocService.java",
+      "service/impl/WeekRecordServiceImpl.java",
+      "service/impl/WeekRecordItemServiceImpl.java",
+      "service/impl/WeekRecordDocServiceImpl.java",
+      "host/resources/code",
+      "host/resources/skills"
+    ],
+    "time": "2026-03-16 09:21"
+  },
+  {
+    "path": "C:\\Users\\admin\\Desktop\\textures2",
+    "exts": [
+      ".json",
+      ".py",
+      ".bat",
+      ".js",
+      ".css",
+      ".ts"
+    ],
+    "ignores": [
+      ".idea",
+      ".vscode",
+      "__pycache__",
+      "coverage",
+      "docs",
+      "node_modules",
+      "resources",
+      "skills"
+    ],
+    "ignore_files": [
+      "controller/BIMImageProcessController.java",
+      "controller/ProgressWeekRecordController.java",
+      "controller/WeekRecordItemController.java",
+      "entity/WeekRecord.java",
+      "entity/WeekRecordDoc.java",
+      "entity/WeekRecordItem.java",
+      "mapper/WeekRecordDocMapper.java",
+      "mapper/WeekRecordItemMapper.java",
+      "mapper/WeekRecordMapper.java",
+      "pojo/request/WeekRecordRequest.java",
+      "pojo/request/WeekRecordItemRequest.java",
+      "pojo/response/WeekRecordItemVo.java",
+      "pojo/response/WeekRecordDetailVO.java",
+      "service/WeekRecordService.java",
+      "service/WeekRecordItemService.java",
+      "service/WeekRecordDocService.java",
+      "service/impl/WeekRecordServiceImpl.java",
+      "service/impl/WeekRecordItemServiceImpl.java",
+      "service/impl/WeekRecordDocServiceImpl.java",
+      "host/resources/code",
+      "host/resources/skills"
+    ],
+    "time": "2026-03-16 09:04"
+  },
+  {
+    "path": "D:\\Project\\collection-of-browser-plugins\\collection-of-browser-plugins\\host",
+    "exts": [
+      ".py"
+    ],
+    "ignores": [
+      "node_modules",
+      ".git",
+      "dist",
+      ".idea",
+      ".vscode",
+      "coverage",
+      "__pycache__"
+    ],
+    "ignore_files": [],
+    "time": "2026-03-16 09:01"
+  },
+  {
+    "path": "D:\\Project\\Browser-plugins\\collection-of-browser-plugins",
+    "exts": [
+      ".json",
+      ".py",
+      ".bat",
+      ".js",
+      ".css",
+      ".ts"
+    ],
+    "ignores": [
+      ".idea",
+      ".vscode",
+      "__pycache__",
+      "coverage",
+      "docs",
+      "node_modules",
+      "resources",
+      "skills"
+    ],
+    "ignore_files": [
+      "controller/BIMImageProcessController.java",
+      "controller/ProgressWeekRecordController.java",
+      "controller/WeekRecordItemController.java",
+      "entity/WeekRecord.java",
+      "entity/WeekRecordDoc.java",
+      "entity/WeekRecordItem.java",
+      "mapper/WeekRecordDocMapper.java",
+      "mapper/WeekRecordItemMapper.java",
+      "mapper/WeekRecordMapper.java",
+      "pojo/request/WeekRecordRequest.java",
+      "pojo/request/WeekRecordItemRequest.java",
+      "pojo/response/WeekRecordItemVo.java",
+      "pojo/response/WeekRecordDetailVO.java",
+      "service/WeekRecordService.java",
+      "service/WeekRecordItemService.java",
+      "service/WeekRecordDocService.java",
+      "service/impl/WeekRecordServiceImpl.java",
+      "service/impl/WeekRecordItemServiceImpl.java",
+      "service/impl/WeekRecordDocServiceImpl.java",
+      "host/resources/code",
+      "host/resources/skills"
+    ],
+    "time": "2026-03-15 23:27"
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\测试代码回退功能",
+    "exts": [
+      ".txt"
+    ],
+    "ignores": [
+      ".idea",
+      ".vscode",
+      "__pycache__",
+      "coverage",
+      "docs",
+      "node_modules",
+      "resources",
+      "skills"
+    ],
+    "ignore_files": [
+      "controller/BIMImageProcessController.java",
+      "controller/ProgressWeekRecordController.java",
+      "controller/WeekRecordItemController.java",
+      "entity/WeekRecord.java",
+      "entity/WeekRecordDoc.java",
+      "entity/WeekRecordItem.java",
+      "mapper/WeekRecordDocMapper.java",
+      "mapper/WeekRecordItemMapper.java",
+      "mapper/WeekRecordMapper.java",
+      "pojo/request/WeekRecordRequest.java",
+      "pojo/request/WeekRecordItemRequest.java",
+      "pojo/response/WeekRecordItemVo.java",
+      "pojo/response/WeekRecordDetailVO.java",
+      "service/WeekRecordService.java",
+      "service/WeekRecordItemService.java",
+      "service/WeekRecordDocService.java",
+      "service/impl/WeekRecordServiceImpl.java",
+      "service/impl/WeekRecordItemServiceImpl.java",
+      "service/impl/WeekRecordDocServiceImpl.java",
+      "host/resources/code",
+      "host/resources/skills"
+    ],
+    "time": "2026-03-15 23:24"
+  },
+  {
+    "path": "D:\\Project\\Three\\Forge-Three",
+    "exts": [
+      ".vue",
+      ".ts",
+      ".js",
+      ".json",
+      ".scss",
+      ".html",
+      ".css"
+    ],
+    "ignores": [
+      "node_modules",
+      ".git",
+      "dist",
+      ".idea",
+      ".vscode",
+      "build"
+    ],
+    "ignore_files": [],
+    "time": "2026-03-13 22:55"
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\测试代码回退功能\\D.txt",
+    "exts": [
+      ".json",
+      ".py",
+      ".bat",
+      ".js",
+      ".css"
+    ],
+    "ignores": [
+      ".idea",
+      ".vscode",
+      "__pycache__",
+      "coverage",
+      "docs",
+      "node_modules",
+      "resources",
+      "skills"
+    ],
+    "ignore_files": [
+      "controller/BIMImageProcessController.java",
+      "controller/ProgressWeekRecordController.java",
+      "controller/WeekRecordItemController.java",
+      "entity/WeekRecord.java",
+      "entity/WeekRecordDoc.java",
+      "entity/WeekRecordItem.java",
+      "mapper/WeekRecordDocMapper.java",
+      "mapper/WeekRecordItemMapper.java",
+      "mapper/WeekRecordMapper.java",
+      "pojo/request/WeekRecordRequest.java",
+      "pojo/request/WeekRecordItemRequest.java",
+      "pojo/response/WeekRecordItemVo.java",
+      "pojo/response/WeekRecordDetailVO.java",
+      "service/WeekRecordService.java",
+      "service/WeekRecordItemService.java",
+      "service/WeekRecordDocService.java",
+      "service/impl/WeekRecordServiceImpl.java",
+      "service/impl/WeekRecordItemServiceImpl.java",
+      "service/impl/WeekRecordDocServiceImpl.java",
+      "host/resources/code",
+      "host/resources/skills"
+    ],
+    "time": "2026-03-13 19:51"
+  },
+  {
+    "path": "D:\\Project\\collection-of-browser-plugins\\gemini 锚点\\gemini-toc-extension",
+    "exts": [
+      ".json",
+      ".py",
+      ".bat",
+      ".js",
+      ".css"
+    ],
+    "ignores": [
+      ".idea",
+      ".vscode",
+      "__pycache__",
+      "coverage",
+      "docs",
+      "node_modules",
+      "resources",
+      "skills"
+    ],
+    "ignore_files": [
+      "controller/BIMImageProcessController.java",
+      "controller/ProgressWeekRecordController.java",
+      "controller/WeekRecordItemController.java",
+      "entity/WeekRecord.java",
+      "entity/WeekRecordDoc.java",
+      "entity/WeekRecordItem.java",
+      "mapper/WeekRecordDocMapper.java",
+      "mapper/WeekRecordItemMapper.java",
+      "mapper/WeekRecordMapper.java",
+      "pojo/request/WeekRecordRequest.java",
+      "pojo/request/WeekRecordItemRequest.java",
+      "pojo/response/WeekRecordItemVo.java",
+      "pojo/response/WeekRecordDetailVO.java",
+      "service/WeekRecordService.java",
+      "service/WeekRecordItemService.java",
+      "service/WeekRecordDocService.java",
+      "service/impl/WeekRecordServiceImpl.java",
+      "service/impl/WeekRecordItemServiceImpl.java",
+      "service/impl/WeekRecordDocServiceImpl.java",
+      "host/resources"
+    ],
+    "time": "2026-03-12 11:16"
+  },
+  {
+    "path": "D:\\Project\\collection-of-browser-plugins\\auto-paste-extension",
+    "exts": [
+      ".json",
+      ".py",
+      ".bat",
+      ".js",
+      ".css"
+    ],
+    "ignores": [
+      ".idea",
+      ".vscode",
+      "__pycache__",
+      "coverage",
+      "docs",
+      "node_modules",
+      "resources",
+      "skills"
+    ],
+    "ignore_files": [
+      "controller/BIMImageProcessController.java",
+      "controller/ProgressWeekRecordController.java",
+      "controller/WeekRecordItemController.java",
+      "entity/WeekRecord.java",
+      "entity/WeekRecordDoc.java",
+      "entity/WeekRecordItem.java",
+      "mapper/WeekRecordDocMapper.java",
+      "mapper/WeekRecordItemMapper.java",
+      "mapper/WeekRecordMapper.java",
+      "pojo/request/WeekRecordRequest.java",
+      "pojo/request/WeekRecordItemRequest.java",
+      "pojo/response/WeekRecordItemVo.java",
+      "pojo/response/WeekRecordDetailVO.java",
+      "service/WeekRecordService.java",
+      "service/WeekRecordItemService.java",
+      "service/WeekRecordDocService.java",
+      "service/impl/WeekRecordServiceImpl.java",
+      "service/impl/WeekRecordItemServiceImpl.java",
+      "service/impl/WeekRecordDocServiceImpl.java",
+      "host/resources"
+    ],
+    "time": "2026-03-12 10:59"
+  },
+  {
+    "path": "D:\\Project\\Three\\Forge-Three\\packages\\core-engine",
+    "exts": [
+      ".vue",
+      ".ts",
+      ".js",
+      ".json",
+      ".scss"
+    ],
+    "ignores": [
+      "node_modules",
+      ".git",
+      "dist",
+      ".idea",
+      ".vscode",
+      "build"
+    ],
+    "time": "2026-03-08 21:06"
+  },
+  {
+    "path": "D:\\Project\\Three\\web-components-threejs\\packages\\core",
+    "exts": [
+      ".vue",
+      ".ts",
+      ".js",
+      ".json",
+      ".scss"
+    ],
+    "ignores": [
+      ".idea",
+      ".vscode",
+      "__pycache__",
+      "coverage",
+      "app"
+    ],
+    "time": "2026-03-07 18:42"
+  },
+  {
+    "path": "D:\\Project\\Resources",
+    "exts": [
+      ".vue",
+      ".ts",
+      ".js",
+      ".json",
+      ".scss"
+    ],
+    "ignores": [
+      ".idea",
+      ".vscode",
+      "__pycache__",
+      "coverage",
+      "app"
+    ],
+    "time": "2026-03-05 20:27"
+  },
+  {
+    "path": "D:\\Project\\Three\\3DImage",
+    "exts": [
+      ".vue",
+      ".ts",
+      ".js",
+      ".json",
+      ".css"
+    ],
+    "ignores": [
+      ".idea",
+      ".vscode",
+      "__pycache__",
+      "coverage",
+      "app"
+    ],
+    "time": "2026-02-28 21:41"
+  },
+  {
+    "path": "D:\\Project\\zxNSBDService\\onemap-service\\nsbd-onemap-service\\src\\main\\java\\com\\hnsl\\onemap\\modular\\realtime",
+    "exts": [
+      ".java",
+      ".xml"
+    ],
+    "ignores": [
+      "node_modules",
+      ".git",
+      "dist",
+      ".idea",
+      ".vscode",
+      "coverage",
+      "__pycache__"
+    ],
+    "time": "2026-03-05 18:38"
+  },
+  {
+    "path": "D:\\Project\\tmy\\tmy_backend\\src\\main\\java\\com\\hnshuili\\modular\\construction\\progressModular",
+    "exts": [
+      ".java",
+      ".xml"
+    ],
+    "ignores": [
+      "node_modules",
+      ".git",
+      "dist",
+      ".idea",
+      ".vscode",
+      "coverage",
+      "__pycache__"
+    ],
+    "time": "2026-03-05 11:33"
+  },
+  {
+    "path": "D:\\Project\\zxNSBDService\\onemap-service\\src\\main\\java\\com\\hnsl\\onemap\\modular\\realtime",
+    "exts": [
+      ".java",
+      ".xml"
+    ],
+    "ignores": [
+      "node_modules",
+      ".git",
+      "dist",
+      ".idea",
+      ".vscode",
+      "coverage",
+      "__pycache__"
+    ],
+    "time": "2026-03-02 09:23"
+  },
+  {
+    "path": "D:\\Project\\Three\\web-components-threejs",
+    "exts": [
+      ".vue",
+      ".ts",
+      ".js",
+      ".json",
+      ".css"
+    ],
+    "ignores": [
+      ".idea",
+      ".vscode",
+      "__pycache__",
+      "coverage",
+      "docs",
+      "node_modules"
+    ],
+    "time": "2026-02-26 22:53"
+  },
+  {
+    "path": "D:\\Project\\Three\\web-components-threejs\\packages\\core\\src",
+    "exts": [
+      ".vue",
+      ".ts",
+      ".js",
+      ".json",
+      ".css"
+    ],
+    "ignores": [
+      ".idea",
+      ".vscode",
+      "__pycache__",
+      "coverage",
+      "app"
+    ],
+    "time": "2026-02-26 22:02"
+  },
+  {
+    "path": "D:\\aa\\web-components-dome",
+    "exts": [
+      ".vue",
+      ".ts",
+      ".js",
+      ".json"
+    ],
+    "ignores": [
+      "node_modules",
+      ".git",
+      "dist",
+      ".idea",
+      ".vscode",
+      "coverage",
+      "__pycache__"
+    ],
+    "time": "2026-02-25 11:04"
+  },
+  {
+    "path": "D:\\Project\\python\\Clipboard-win",
+    "exts": [
+      ".py"
+    ],
+    "ignores": [
+      ".idea",
+      ".vscode",
+      "__pycache__",
+      "coverage",
+      "cache",
+      "output",
+      "dist",
+      "build",
+      ".venv"
+    ],
+    "time": "2026-02-25 21:30"
+  }
+]

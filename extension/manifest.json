@@ -1,0 +1,59 @@
+{
+    "manifest_version": 3,
+    "name": "浏览器代码打包器",
+    "version": "2.0",
+    "description": "浏览器中 打包代码，一键覆盖本地 代码，无需手动操作，本地代码一键打包，粘贴到浏览器中",
+    "permissions": [
+        "nativeMessaging",
+        "activeTab",
+        "scripting"
+    ],
+    "background": {
+        "service_worker": "background.js"
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "https://gemini.google.com/*",
+                "https://chatgpt.com/*",
+                "https://claude.ai/*"
+            ],
+            "css": [
+                "css/comic.css",
+                "css/packer.css",
+                "css/agent.css",
+                "css/settings.css"
+            ],
+            "js": [
+                "js/core/store.js",
+                "js/core/extractor.js",
+                "js/ui/components.js",
+                "js/ui/tree_modal.js",
+                "js/ui/page_enhancer.js",
+                "js/ui/chat_navigator.js",
+                "js/ui/tab_packer.js",
+                "js/ui/tab_agent.js",
+                "js/ui/tab_settings.js",
+                "js/slash_menu.js",
+                "content.js"
+            ],
+            "run_at": "document_end"
+        }
+    ],
+    "web_accessible_resources": [
+        {
+            "resources": [
+                "css/comic.css",
+                "css/packer.css",
+                "css/agent.css",
+                "css/settings.css"
+            ],
+            "matches": ["<all_urls>"]
+        }
+    ],
+    "icons": {
+        "16": "icon.png",
+        "48": "icon.png",
+        "128": "icon.png"
+    }
+}

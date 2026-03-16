@@ -1,0 +1,60 @@
+/* =========================================
+   打包器视图 (Packer Tab) 专属样式
+   =========================================
+*/
+
+/* 目标路径历史下拉 */
+.hist-toggle-btn {
+    width: 40px; background: var(--comic-blue); border: 2px solid var(--comic-black); border-radius: 8px;
+    display: flex; align-items: center; justify-content: center; cursor: pointer; font-size: 20px;
+}
+.history-dropdown {
+    position: absolute; top: 105%; left: 0; right: 0; background: white; border: var(--border-thick);
+    border-radius: 8px; max-height: 0; overflow: hidden; transition: max-height 0.3s ease;
+    z-index: 1000 !important; box-shadow: 6px 6px 0px rgba(0,0,0,0.3);
+}
+.history-dropdown.show { max-height: 200px; overflow-y: auto; }
+.hist-item { padding: 10px; border-bottom: 2px dashed #eee; font-size: 13px; cursor: pointer; transition: background 0.2s; }
+.hist-item:hover { background: var(--comic-yellow); }
+
+/* 高级设置抽屉区 */
+.gray-zone {
+    max-height: 0; opacity: 0; overflow: hidden; transition: all 0.4s ease-in-out; background: #F3F4F6;
+    padding: 0 10px; border-radius: 0 0 12px 12px; border: var(--border-thick); border-top: none; margin-top: -5px;
+}
+.gray-zone.expanded { max-height: 600px; opacity: 1; padding: 20px 10px 15px 10px; }
+
+/* 智能标签选择器 */
+.smart-selector {
+    border: 2px solid var(--comic-black); border-radius: 8px; background: #fff; padding: 5px; margin-bottom: 10px; position: relative;
+}
+.tags-area { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 5px; }
+.tag {
+    background: var(--comic-blue); color: white; border: 2px solid var(--comic-black);
+    border-radius: 4px; padding: 2px 6px; font-size: 11px; font-weight: bold; cursor: pointer; display: flex; align-items: center; gap: 4px;
+}
+.search-input { width: 100%; border: none; outline: none; font-size: 12px; border-bottom: 1px dashed #ccc; padding: 4px; }
+.dropdown-list {
+    position: absolute; top: 100%; left: -2px; right: -2px; background: white; border: 2px solid var(--comic-black);
+    border-top: none; border-radius: 0 0 8px 8px; max-height: 150px; overflow-y: auto; z-index: 500; display: none; margin-top: 2px;
+}
+.dropdown-list.show { display: block; }
+.dropdown-item { padding: 8px; cursor: pointer; border-bottom: 1px solid #eee; font-size: 12px; }
+.dropdown-item:hover { background: var(--comic-yellow); }
+
+/* 树形排除菜单 */
+.tree-container { text-align: left; max-height: 300px; overflow-y: auto; border: 2px dashed var(--comic-black); padding: 10px; background: #fafafa; border-radius: 8px; margin-bottom: 10px; }
+.comic-tree { list-style: none; padding-left: 15px; margin: 0; font-size: 13px; font-family: monospace; }
+.comic-tree.root { padding-left: 0; }
+.tree-row { display: flex; align-items: center; gap: 5px; padding: 4px 0; }
+.tree-toggle { cursor: pointer; font-size: 10px; width: 15px; display: inline-block; text-align: center; }
+.tree-row:hover { background: #f0f0f0; }
+
+/* 版本回退时光机 */
+.rollback-list-container { max-height: 250px; overflow-y: auto; text-align: left; margin: 10px 0; border: 2px solid var(--comic-black); border-radius: 8px; background: #fafafa; }
+.rollback-item { padding: 10px; border-bottom: 2px dashed #ddd; cursor: pointer; transition: background 0.2s; display: flex; flex-direction: column; gap: 4px; }
+.rollback-item:hover { background: #FFFBEB; }
+.rollback-item.selected { background: #FEF3C7; border-left: 6px solid var(--comic-purple); padding-left: 4px; }
+.rb-time { font-weight: 900; font-size: 14px; color: var(--comic-black); }
+.rb-files { font-size: 12px; font-weight: bold; color: var(--comic-blue); }
+.rb-files-detail { font-size: 11px; color: #666; font-family: monospace; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }

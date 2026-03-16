@@ -1,0 +1,9 @@
+{
+    "name": "com.browser.code_packer",
+    "description": "Save file to D盘 Host",
+    "path": "D:\\Project\\collection-of-browser-plugins\\collection-of-browser-plugins\\host\\run_host.bat",
+    "type": "stdio",
+    "allowed_origins": [
+        "chrome-extension://hkoeapelbndhhfaalgmhenmgeokbjikh/"
+    ]
+}
