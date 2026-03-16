@@ -9679,3 +9679,795 @@ _config
 [2026-03-16 09:37:29] 🔥 active====== trigger_pack_code
 [2026-03-16 09:37:29] 🗑️ 已清空所有历史版本记录及物理文件。
 [2026-03-16 09:37:29] 🔥
+[2026-03-16 10:13:51] 🚀 Native Host Started
+[2026-03-16 10:13:51] 🔥
+[2026-03-16 10:13:51] 🔥 active====== get_config
+[2026-03-16 10:13:51] 🚀 Native Host Started
+[2026-03-16 10:13:51] 🚀 Native Host Started
+[2026-03-16 10:13:51] 🔥
+[2026-03-16 10:13:51] 🔥
+[2026-03-16 10:13:51] 🔥
+ctive====== get_host_config
+
+[2026-03-16 10:13:51] 🔥
+[2026-03-16 10:13:51] 🚀 Native Host Started
+[2026-03-16 10:13:51] 🔥
+[2026-03-16 10:13:51] 🔥 active====== update_host_config
+[2026-03-16 10:13:51] 🔥
+[2026-03-16 10:13:52] 🚀 Native Host Started
+[2026-03-16 10:13:52] 🔥
+[2026-03-16 10:13:52] 🔥 active====== get_host_config
+[2026-03-16 10:13:52] 🚀 Native Host Started
+[2026-03-16 10:13:52] 🔥
+[2026-03-16 10:13:52] 🔥
+[2026-03-16 10:13:52] 🔥
+[2026-03-16 10:13:52] 🔥 active====== get_agent_config
+[2026-03-16 10:13:52] 🔥 active====== get_config
+[2026-03-16 10:13:52] 🔥
+[2026-03-16 10:13:52] 🔥
+[2026-03-16 10:13:53] 🚀 Native Host Started
+[2026-03-16 10:13:53] 🔥
+[2026-03-16 10:13:53] 🔥 active====== update_host_config
+[2026-03-16 10:13:53] 🔥
+[2026-03-16 10:30:39] 🚀 Native Host Started
+[2026-03-16 10:30:39] 🚀 Native Host Started
+[2026-03-16 10:30:39] 🚀 Native Host Started
+[2026-03-16 10:30:39] 🔥
+[2026-03-16 10:30:39] 🔥
+[2026-03-16 10:30:39] 🔥 active====== get_host_config
+[2026-03-16 10:30:39] 🔥
+[2026-03-16 10:30:39] 🔥 active====== get_config
+[2026-03-16 10:30:39] 🔥 active====== get_agent_config
+[2026-03-16 10:30:39] 🔥
+[2026-03-16 10:30:39] 🔥
+[2026-03-16 10:30:39] 🔥
+[2026-03-16 10:30:41] 🚀 Native Host Started
+[2026-03-16 10:30:41] 🔥
+[2026-03-16 10:30:41] 🔥 active====== update_host_config
+[2026-03-16 10:30:41] 🔥
+[2026-03-16 10:30:42] 🚀 Native Host Started
+[2026-03-16 10:30:42] 🔥
+[2026-03-16 10:30:42] 🔥 active====== trigger_pack_code
+[2026-03-16 10:30:42] 🗑️ 已清空所有历史版本记录及物理文件。
+[2026-03-16 10:30:42] 🔥
+[2026-03-16 10:30:46] 🚀 Native Host Started
+[2026-03-16 10:30:46] 🔥
+[2026-03-16 10:30:46] 🔥 active====== get_file_content
+[2026-03-16 10:30:46] 🔥
+[2026-03-16 10:32:03] 🚀 Native Host Started
+[2026-03-16 10:32:03] 🚀 Native Host Started
+[2026-03-16 10:32:03] 🔥
+[2026-03-16 10:32:03] 🔥 active====== get_config
+[2026-03-16 10:32:03] 🔥
+[2026-03-16 10:32:03] 🔥 active====== get_host_config
+[2026-03-16 10:32:03] 🔥
+[2026-03-16 10:32:03] 🔥
+[2026-03-16 10:32:03] 🚀 Native Host Started
+[2026-03-16 10:32:03] 🔥
+[2026-03-16 10:32:03] 🔥 active====== get_agent_config
+[2026-03-16 10:32:03] 🔥
+[2026-03-16 10:32:05] 🚀 Native Host Started
+[2026-03-16 10:32:05] 🔥
+[2026-03-16 10:32:05] 🔥 active====== trigger_save
+[2026-03-16 10:32:05] ⚠️ 用户选择直接覆盖: D:\Project\collection-of-browser-plugins\collection-of-browser-plugins\host\setup.py
+[2026-03-16 10:32:05] ✅ 生成版本备份成功: 2026年03月16日 10:32:05，共 1 个文件。
+[2026-03-16 10:32:05] 🔥
+[2026-03-16 10:32:12] --- 开始打包 Skills 资源 ---
+[2026-03-16 10:32:12] ❌ Read skill file error canvas-fonts/ArsenalSC-Regular.ttf: 'utf-8' codec can't decode byte 0x91 in position 16: invalid start byte
+[2026-03-16 10:32:12] ❌ Read skill file error canvas-fonts/BigShoulders-Bold.ttf: 'utf-8' codec can't decode byte 0x91 in position 17: invalid start byte
+[2026-03-16 10:32:12] ❌ Read skill file error canvas-fonts/BigShoulders-Regular.ttf: 'utf-8' codec can't decode byte 0x8a in position 17: invalid start byte
+[2026-03-16 10:32:12] ❌ Read skill file error canvas-fonts/Boldonse-Regular.ttf: 'utf-8' codec can't decode byte 0xf6 in position 17: invalid start byte
+[2026-03-16 10:32:12] ❌ Read skill file error canvas-fonts/BricolageGrotesque-Bold.ttf: 'utf-8' codec can't decode byte 0xa7 in position 17: invalid start byte
+[2026-03-16 10:32:12] ❌ Read skill file error canvas-fonts/BricolageGrotesque-Regular.ttf: 'utf-8' codec can't decode byte 0xa7 in position 17: invalid start byte
+[2026-03-16 10:32:12] ❌ Read skill file error canvas-fonts/CrimsonPro-Bold.ttf: 'utf-8' codec can't decode byte 0xe8 in position 17: invalid continuation byte
+[2026-03-16 10:32:12] ❌ Read skill file error canvas-fonts/CrimsonPro-Italic.ttf: 'utf-8' codec can't decode byte 0xe8 in position 17: invalid continuation byte
+[2026-03-16 10:32:12] ❌ Read skill file error canvas-fonts/CrimsonPro-Regular.ttf: 'utf-8' codec can't decode byte 0xe8 in position 17: invalid continuation byte
+[2026-03-16 10:32:12] ❌ Read skill file error canvas-fonts/DMMono-Regular.ttf: 'utf-8' codec can't decode byte 0xd4 in position 34: invalid continuation byte
+[2026-03-16 10:32:12] ❌ Read skill file error canvas-fonts/EricaOne-Regular.ttf: 'utf-8' codec can't decode byte 0x80 in position 7: invalid start byte
+[2026-03-16 10:32:12] ❌ Read skill file error canvas-fonts/GeistMono-Bold.ttf: 'utf-8' codec can't decode byte 0xd0 in position 32: invalid continuation byte
+[2026-03-16 10:32:12] ❌ Read skill file error canvas-fonts/GeistMono-Regular.ttf: 'utf-8' codec can't decode byte 0x80 in position 23: invalid start byte
+[2026-03-16 10:32:12] ❌ Read skill file error canvas-fonts/Gloock-Regular.ttf: 'utf-8' codec can't decode byte 0xa6 in position 17: invalid start byte
+[2026-03-16 10:32:12] ❌ Read skill file error canvas-fonts/IBMPlexMono-Bold.ttf: 'utf-8' codec can't decode byte 0x82 in position 17: invalid start byte
+[2026-03-16 10:32:12] ❌ Read skill file error canvas-fonts/IBMPlexMono-Regular.ttf: 'utf-8' codec can't decode byte 0x82 in position 17: invalid start byte
+[2026-03-16 10:32:12] ❌ Read skill file error canvas-fonts/IBMPlexSerif-Bold.ttf: 'utf-8' codec can't decode byte 0x98 in position 23: invalid start byte
+[2026-03-16 10:32:12] ❌ Read skill file error canvas-fonts/IBMPlexSerif-BoldItalic.ttf: 'utf-8' codec can't decode byte 0x8f in position 19: invalid start byte
+[2026-03-16 10:32:12] ❌ Read skill file error canvas-fonts/IBMPlexSerif-Italic.ttf: 'utf-8' codec can't decode byte 0x8f in position 19: invalid start byte
+[2026-03-16 10:32:12] ❌ Read skill file error canvas-fonts/IBMPlexSerif-Regular.ttf: 'utf-8' codec can't decode byte 0x9c in position 23: invalid start byte
+[2026-03-16 10:32:12] ❌ Read skill file error canvas-fonts/InstrumentSans-Bold.ttf: 'utf-8' codec can't decode byte 0xb9 in position 17: invalid start byte
+[2026-03-16 10:32:12] ❌ Read skill file error canvas-fonts/InstrumentSans-BoldItalic.ttf: 'utf-8' codec can't decode byte 0xff in position 19: invalid start byte
+[2026-03-16 10:32:12] ❌ Read skill file error canvas-fonts/InstrumentSans-Italic.ttf: 'utf-8' codec can't decode byte 0xf1 in position 34: invalid continuation byte
+[2026-03-16 10:32:12] ❌ Read skill file error canvas-fonts/InstrumentSans-Regular.ttf: 'utf-8' codec can't decode byte 0xb9 in position 17: invalid start byte
+[2026-03-16 10:32:12] ❌ Read skill file error canvas-fonts/InstrumentSerif-Italic.ttf: 'utf-8' codec can't decode byte 0xdc in position 23: invalid continuation byte
+[2026-03-16 10:32:12] ❌ Read skill file error canvas-fonts/InstrumentSerif-Regular.ttf: 'utf-8' codec can't decode byte 0xd7 in position 19: invalid continuation byte
+[2026-03-16 10:32:12] ❌ Read skill file error canvas-fonts/Italiana-Regular.ttf: 'utf-8' codec can't decode byte 0x80 in position 7: invalid start byte
+[2026-03-16 10:32:12] ❌ Read skill file error canvas-fonts/JetBrainsMono-Bold.ttf: 'utf-8' codec can't decode byte 0xee in position 17: invalid continuation byte
+[2026-03-16 10:32:12] ❌ Read skill file error canvas-fonts/JetBrainsMono-Regular.ttf: 'utf-8' codec can't decode byte 0xee in position 17: invalid continuation byte
+[2026-03-16 10:32:12] ❌ Read skill file error canvas-fonts/Jura-Light.ttf: 'utf-8' codec can't decode byte 0xa1 in position 19: invalid start byte
+[2026-03-16 10:32:12] ❌ Read skill file error canvas-fonts/Jura-Medium.ttf: 'utf-8' codec can't decode byte 0xa1 in position 19: invalid start byte
+[2026-03-16 10:32:12] ❌ Read skill file error canvas-fonts/LibreBaskerville-Regular.ttf: 'utf-8' codec can't decode byte 0xfd in position 19: invalid start byte
+[2026-03-16 10:32:12] ❌ Read skill file error canvas-fonts/Lora-Bold.ttf: 'utf-8' codec can't decode byte 0x92 in position 16: invalid start byte
+[2026-03-16 10:32:12] ❌ Read skill file error canvas-fonts/Lora-BoldItalic.ttf: 'utf-8' codec can't decode byte 0x9a in position 16: invalid start byte
+[2026-03-16 10:32:12] ❌ Read skill file error canvas-fonts/Lora-Italic.ttf: 'utf-8' codec can't decode byte 0x9a in position 16: invalid start byte
+[2026-03-16 10:32:12] ❌ Read skill file error canvas-fonts/Lora-Regular.ttf: 'utf-8' codec can't decode byte 0x92 in position 16: invalid start byte
+[2026-03-16 10:32:12] ❌ Read skill file error canvas-fonts/NationalPark-Bold.ttf: 'utf-8' codec can't decode byte 0x87 in position 16: invalid start byte
+[2026-03-16 10:32:12] ❌ Read skill file error canvas-fonts/NationalPark-Regular.ttf: 'utf-8' codec can't decode byte 0x80 in position 16: invalid start byte
+[2026-03-16 10:32:12] ❌ Read skill file error canvas-fonts/NothingYouCouldDo-Regular.ttf: 'utf-8' codec can't decode byte 0x80 in position 7: invalid start byte
+[2026-03-16 10:32:12] ❌ Read skill file error canvas-fonts/Outfit-Bold.ttf: 'utf-8' codec can't decode byte 0xd8 in position 17: invalid continuation byte
+[2026-03-16 10:32:12] ❌ Read skill file error canvas-fonts/Outfit-Regular.ttf: 'utf-8' codec can't decode byte 0xba in position 27: invalid start byte
+[2026-03-16 10:32:12] ❌ Read skill file error canvas-fonts/PixelifySans-Medium.ttf: 'utf-8' codec can't decode byte 0xac in position 17: invalid start byte
+[2026-03-16 10:32:12] ❌ Read skill file error canvas-fonts/PoiretOne-Regular.ttf: 'utf-8' codec can't decode byte 0x80 in position 7: invalid start byte
+[2026-03-16 10:32:12] ❌ Read skill file error canvas-fonts/RedHatMono-Bold.ttf: 'utf-8' codec can't decode byte 0xdc in position 19: invalid continuation byte
+[2026-03-16 10:32:12] ❌ Read skill file error canvas-fonts/RedHatMono-Regular.ttf: 'utf-8' codec can't decode byte 0xdc in position 19: invalid continuation byte
+[2026-03-16 10:32:12] ❌ Read skill file error canvas-fonts/Silkscreen-Regular.ttf: 'utf-8' codec can't decode byte 0xd8 in position 17: invalid continuation byte
+[2026-03-16 10:32:12] ❌ Read skill file error canvas-fonts/SmoochSans-Medium.ttf: 'utf-8' codec can't decode byte 0x81 in position 16: invalid start byte
+[2026-03-16 10:32:12] ❌ Read skill file error canvas-fonts/Tektur-Medium.ttf: 'utf-8' codec can't decode byte 0xa8 in position 19: invalid start byte
+[2026-03-16 10:32:12] ❌ Read skill file error canvas-fonts/Tektur-Regular.ttf: 'utf-8' codec can't decode byte 0xa8 in position 19: invalid start byte
+[2026-03-16 10:32:12] ❌ Read skill file error canvas-fonts/WorkSans-Bold.ttf: 'utf-8' codec can't decode byte 0xc2 in position 27: invalid continuation byte
+[2026-03-16 10:32:12] ❌ Read skill file error canvas-fonts/WorkSans-BoldItalic.ttf: 'utf-8' codec can't decode byte 0xa1 in position 17: invalid start byte
+[2026-03-16 10:32:12] ❌ Read skill file error canvas-fonts/WorkSans-Italic.ttf: 'utf-8' codec can't decode byte 0xa1 in position 17: invalid start byte
+[2026-03-16 10:32:12] ❌ Read skill file error canvas-fonts/WorkSans-Regular.ttf: 'utf-8' codec can't decode byte 0xc2 in position 27: invalid continuation byte
+[2026-03-16 10:32:12] ❌ Read skill file error canvas-fonts/YoungSerif-Regular.ttf: 'utf-8' codec can't decode byte 0x88 in position 32: invalid start byte
+[2026-03-16 10:32:12] ❌ Read skill file error theme-showcase.pdf: 'utf-8' codec can't decode byte 0x93 in position 10: invalid start byte
+[2026-03-16 10:32:12] ❌ Read skill file error scripts/shadcn-components.tar.gz: 'utf-8' codec can't decode byte 0x8b in position 1: invalid start byte
+[2026-03-16 10:32:12] 打包成功! 更新了 23 个 Skills 指令。
+[2026-03-16 10:32:23] 🚀 Native Host Started
+[2026-03-16 10:32:23] 🔥
+[2026-03-16 10:32:23] 🔥 active====== update_host_config
+[2026-03-16 10:32:23] 🔥
+[2026-03-16 10:32:25] 🚀 Native Host Started
+[2026-03-16 10:32:25] 🔥
+[2026-03-16 10:32:25] 🔥 active====== update_host_config
+[2026-03-16 10:32:25] 🔥
+[2026-03-16 10:32:25] 🚀 Native Host Started
+[2026-03-16 10:32:25] 🔥
+[2026-03-16 10:32:25] 🔥 active====== get_host_config
+[2026-03-16 10:32:25] 🔥
+[2026-03-16 10:32:26] 🚀 Native Host Started
+[2026-03-16 10:32:26] 🔥
+[2026-03-16 10:32:26] 🔥 active====== trigger_pack_skills
+[2026-03-16 10:32:26] --- 开始打包 Skills 资源 ---
+[2026-03-16 10:32:26] ❌ Read skill file error canvas-fonts/ArsenalSC-Regular.ttf: 'utf-8' codec can't decode byte 0x91 in position 16: invalid start byte
+[2026-03-16 10:32:26] ❌ Read skill file error canvas-fonts/BigShoulders-Bold.ttf: 'utf-8' codec can't decode byte 0x91 in position 17: invalid start byte
+[2026-03-16 10:32:26] ❌ Read skill file error canvas-fonts/BigShoulders-Regular.ttf: 'utf-8' codec can't decode byte 0x8a in position 17: invalid start byte
+[2026-03-16 10:32:26] ❌ Read skill file error canvas-fonts/Boldonse-Regular.ttf: 'utf-8' codec can't decode byte 0xf6 in position 17: invalid start byte
+[2026-03-16 10:32:26] ❌ Read skill file error canvas-fonts/BricolageGrotesque-Bold.ttf: 'utf-8' codec can't decode byte 0xa7 in position 17: invalid start byte
+[2026-03-16 10:32:26] ❌ Read skill file error canvas-fonts/BricolageGrotesque-Regular.ttf: 'utf-8' codec can't decode byte 0xa7 in position 17: invalid start byte
+[2026-03-16 10:32:26] ❌ Read skill file error canvas-fonts/CrimsonPro-Bold.ttf: 'utf-8' codec can't decode byte 0xe8 in position 17: invalid continuation byte
+[2026-03-16 10:32:26] ❌ Read skill file error canvas-fonts/CrimsonPro-Italic.ttf: 'utf-8' codec can't decode byte 0xe8 in position 17: invalid continuation byte
+[2026-03-16 10:32:26] ❌ Read skill file error canvas-fonts/CrimsonPro-Regular.ttf: 'utf-8' codec can't decode byte 0xe8 in position 17: invalid continuation byte
+[2026-03-16 10:32:26] ❌ Read skill file error canvas-fonts/DMMono-Regular.ttf: 'utf-8' codec can't decode byte 0xd4 in position 34: invalid continuation byte
+[2026-03-16 10:32:26] ❌ Read skill file error canvas-fonts/EricaOne-Regular.ttf: 'utf-8' codec can't decode byte 0x80 in position 7: invalid start byte
+[2026-03-16 10:32:26] ❌ Read skill file error canvas-fonts/GeistMono-Bold.ttf: 'utf-8' codec can't decode byte 0xd0 in position 32: invalid continuation byte
+[2026-03-16 10:32:26] ❌ Read skill file error canvas-fonts/GeistMono-Regular.ttf: 'utf-8' codec can't decode byte 0x80 in position 23: invalid start byte
+[2026-03-16 10:32:26] ❌ Read skill file error canvas-fonts/Gloock-Regular.ttf: 'utf-8' codec can't decode byte 0xa6 in position 17: invalid start byte
+[2026-03-16 10:32:26] ❌ Read skill file error canvas-fonts/IBMPlexMono-Bold.ttf: 'utf-8' codec can't decode byte 0x82 in position 17: invalid start byte
+[2026-03-16 10:32:26] ❌ Read skill file error canvas-fonts/IBMPlexMono-Regular.ttf: 'utf-8' codec can't decode byte 0x82 in position 17: invalid start byte
+[2026-03-16 10:32:26] ❌ Read skill file error canvas-fonts/IBMPlexSerif-Bold.ttf: 'utf-8' codec can't decode byte 0x98 in position 23: invalid start byte
+[2026-03-16 10:32:26] ❌ Read skill file error canvas-fonts/IBMPlexSerif-BoldItalic.ttf: 'utf-8' codec can't decode byte 0x8f in position 19: invalid start byte
+[2026-03-16 10:32:26] ❌ Read skill file error canvas-fonts/IBMPlexSerif-Italic.ttf: 'utf-8' codec can't decode byte 0x8f in position 19: invalid start byte
+[2026-03-16 10:32:26] ❌ Read skill file error canvas-fonts/IBMPlexSerif-Regular.ttf: 'utf-8' codec can't decode byte 0x9c in position 23: invalid start byte
+[2026-03-16 10:32:26] ❌ Read skill file error canvas-fonts/InstrumentSans-Bold.ttf: 'utf-8' codec can't decode byte 0xb9 in position 17: invalid start byte
+[2026-03-16 10:32:26] ❌ Read skill file error canvas-fonts/InstrumentSans-BoldItalic.ttf: 'utf-8' codec can't decode byte 0xff in position 19: invalid start byte
+[2026-03-16 10:32:26] ❌ Read skill file error canvas-fonts/InstrumentSans-Italic.ttf: 'utf-8' codec can't decode byte 0xf1 in position 34: invalid continuation byte
+[2026-03-16 10:32:26] ❌ Read skill file error canvas-fonts/InstrumentSans-Regular.ttf: 'utf-8' codec can't decode byte 0xb9 in position 17: invalid start byte
+[2026-03-16 10:32:26] ❌ Read skill file error canvas-fonts/InstrumentSerif-Italic.ttf: 'utf-8' codec can't decode byte 0xdc in position 23: invalid continuation byte
+[2026-03-16 10:32:26] ❌ Read skill file error canvas-fonts/InstrumentSerif-Regular.ttf: 'utf-8' codec can't decode byte 0xd7 in position 19: invalid continuation byte
+[2026-03-16 10:32:26] ❌ Read skill file error canvas-fonts/Italiana-Regular.ttf: 'utf-8' codec can't decode byte 0x80 in position 7: invalid start byte
+[2026-03-16 10:32:26] ❌ Read skill file error canvas-fonts/JetBrainsMono-Bold.ttf: 'utf-8' codec can't decode byte 0xee in position 17: invalid continuation byte
+[2026-03-16 10:32:26] ❌ Read skill file error canvas-fonts/JetBrainsMono-Regular.ttf: 'utf-8' codec can't decode byte 0xee in position 17: invalid continuation byte
+[2026-03-16 10:32:26] ❌ Read skill file error canvas-fonts/Jura-Light.ttf: 'utf-8' codec can't decode byte 0xa1 in position 19: invalid start byte
+[2026-03-16 10:32:26] ❌ Read skill file error canvas-fonts/Jura-Medium.ttf: 'utf-8' codec can't decode byte 0xa1 in position 19: invalid start byte
+[2026-03-16 10:32:26] ❌ Read skill file error canvas-fonts/LibreBaskerville-Regular.ttf: 'utf-8' codec can't decode byte 0xfd in position 19: invalid start byte
+[2026-03-16 10:32:26] ❌ Read skill file error canvas-fonts/Lora-Bold.ttf: 'utf-8' codec can't decode byte 0x92 in position 16: invalid start byte
+[2026-03-16 10:32:26] ❌ Read skill file error canvas-fonts/Lora-BoldItalic.ttf: 'utf-8' codec can't decode byte 0x9a in position 16: invalid start byte
+[2026-03-16 10:32:26] ❌ Read skill file error canvas-fonts/Lora-Italic.ttf: 'utf-8' codec can't decode byte 0x9a in position 16: invalid start byte
+[2026-03-16 10:32:26] ❌ Read skill file error canvas-fonts/Lora-Regular.ttf: 'utf-8' codec can't decode byte 0x92 in position 16: invalid start byte
+[2026-03-16 10:32:26] ❌ Read skill file error canvas-fonts/NationalPark-Bold.ttf: 'utf-8' codec can't decode byte 0x87 in position 16: invalid start byte
+[2026-03-16 10:32:26] ❌ Read skill file error canvas-fonts/NationalPark-Regular.ttf: 'utf-8' codec can't decode byte 0x80 in position 16: invalid start byte
+[2026-03-16 10:32:26] ❌ Read skill file error canvas-fonts/NothingYouCouldDo-Regular.ttf: 'utf-8' codec can't decode byte 0x80 in position 7: invalid start byte
+[2026-03-16 10:32:26] ❌ Read skill file error canvas-fonts/Outfit-Bold.ttf: 'utf-8' codec can't decode byte 0xd8 in position 17: invalid continuation byte
+[2026-03-16 10:32:26] ❌ Read skill file error canvas-fonts/Outfit-Regular.ttf: 'utf-8' codec can't decode byte 0xba in position 27: invalid start byte
+[2026-03-16 10:32:26] ❌ Read skill file error canvas-fonts/PixelifySans-Medium.ttf: 'utf-8' codec can't decode byte 0xac in position 17: invalid start byte
+[2026-03-16 10:32:26] ❌ Read skill file error canvas-fonts/PoiretOne-Regular.ttf: 'utf-8' codec can't decode byte 0x80 in position 7: invalid start byte
+[2026-03-16 10:32:26] ❌ Read skill file error canvas-fonts/RedHatMono-Bold.ttf: 'utf-8' codec can't decode byte 0xdc in position 19: invalid continuation byte
+[2026-03-16 10:32:26] ❌ Read skill file error canvas-fonts/RedHatMono-Regular.ttf: 'utf-8' codec can't decode byte 0xdc in position 19: invalid continuation byte
+[2026-03-16 10:32:26] ❌ Read skill file error canvas-fonts/Silkscreen-Regular.ttf: 'utf-8' codec can't decode byte 0xd8 in position 17: invalid continuation byte
+[2026-03-16 10:32:26] ❌ Read skill file error canvas-fonts/SmoochSans-Medium.ttf: 'utf-8' codec can't decode byte 0x81 in position 16: invalid start byte
+[2026-03-16 10:32:26] ❌ Read skill file error canvas-fonts/Tektur-Medium.ttf: 'utf-8' codec can't decode byte 0xa8 in position 19: invalid start byte
+[2026-03-16 10:32:26] ❌ Read skill file error canvas-fonts/Tektur-Regular.ttf: 'utf-8' codec can't decode byte 0xa8 in position 19: invalid start byte
+[2026-03-16 10:32:26] ❌ Read skill file error canvas-fonts/WorkSans-Bold.ttf: 'utf-8' codec can't decode byte 0xc2 in position 27: invalid continuation byte
+[2026-03-16 10:32:26] ❌ Read skill file error canvas-fonts/WorkSans-BoldItalic.ttf: 'utf-8' codec can't decode byte 0xa1 in position 17: invalid start byte
+[2026-03-16 10:32:26] ❌ Read skill file error canvas-fonts/WorkSans-Italic.ttf: 'utf-8' codec can't decode byte 0xa1 in position 17: invalid start byte
+[2026-03-16 10:32:26] ❌ Read skill file error canvas-fonts/WorkSans-Regular.ttf: 'utf-8' codec can't decode byte 0xc2 in position 27: invalid continuation byte
+[2026-03-16 10:32:26] ❌ Read skill file error canvas-fonts/YoungSerif-Regular.ttf: 'utf-8' codec can't decode byte 0x88 in position 32: invalid start byte
+[2026-03-16 10:32:26] ❌ Read skill file error theme-showcase.pdf: 'utf-8' codec can't decode byte 0x93 in position 10: invalid start byte
+[2026-03-16 10:32:26] ❌ Read skill file error scripts/shadcn-components.tar.gz: 'utf-8' codec can't decode byte 0x8b in position 1: invalid start byte
+[2026-03-16 10:32:26] 打包成功! 更新了 23 个 Skills 指令。
+[2026-03-16 10:32:26] 🔥
+[2026-03-16 10:32:26] 🚀 Native Host Started
+[2026-03-16 10:32:26] 🔥
+[2026-03-16 10:32:26] 🔥 active====== get_config
+[2026-03-16 10:32:26] 🔥
+[2026-03-16 10:32:28] 🚀 Native Host Started
+[2026-03-16 10:32:28] 🔥
+[2026-03-16 10:32:28] 🔥 active====== update_host_config
+[2026-03-16 10:32:28] 🔥
+[2026-03-16 14:34:34] 🚀 Native Host Started
+[2026-03-16 14:34:34] 🔥
+[2026-03-16 14:34:34] 🔥
+[2026-03-16 14:34:34] 🔥 active====== get_config
+nfig
+[2026-03-16 14:34:34] 🔥
+[2026-03-16 14:34:34] 🚀 Native Host Started
+[2026-03-16 14:34:34] 🔥
+[2026-03-16 14:34:34] 🔥
+[2026-03-16 14:34:34] 🔥 active====== get_host_config
+[2026-03-16 14:34:34] 🔥
+[2026-03-16 14:34:34] 🚀 Native Host Started
+[2026-03-16 14:34:34] 🔥
+[2026-03-16 14:34:34] 🔥 active====== update_host_config
+[2026-03-16 14:34:34] 🔥
+[2026-03-16 14:41:52] 🚀 Native Host Started
+[2026-03-16 14:41:52] 🔥
+[2026-03-16 14:41:52] 🔥 active====== get_agent_config
+[2026-03-16 14:41:52] 🚀 Native Host Started
+[2026-03-16 14:41:52] 🔥
+[2026-03-16 14:41:52] 🔥 active====== get_host_config
+[2026-03-16 14:41:52] 🔥
+[2026-03-16 14:41:52] 🔥
+[2026-03-16 14:41:52] 🚀 Native Host Started
+[2026-03-16 14:41:52] 🔥
+[2026-03-16 14:41:52] 🔥 active====== get_config
+[2026-03-16 14:41:52] 🔥
+[2026-03-16 14:41:53] 🚀 Native Host Started
+[2026-03-16 14:41:53] 🔥
+[2026-03-16 14:41:53] 🔥 active====== update_host_config
+[2026-03-16 14:41:53] 🔥
+[2026-03-16 14:42:01] 🚀 Native Host Started
+[2026-03-16 14:42:01] 🔥
+[2026-03-16 14:42:01] 🔥 active====== agent_execute
+[2026-03-16 14:42:01] payload: {'code': 'dir', 'type': 'python', 'work_dir': 'C:\\Users\\admin\\Desktop\\textures2'}==
+[2026-03-16 14:42:01] 🔥
+[2026-03-16 14:42:32] 🚀 Native Host Started
+[2026-03-16 14:42:32] 🔥
+[2026-03-16 14:42:32] 🔥 active====== update_agent_config
+[2026-03-16 14:42:32] 🔥
+[2026-03-16 14:42:51] 🚀 Native Host Started
+[2026-03-16 14:42:51] 🔥
+[2026-03-16 14:42:51] 🔥 active====== agent_execute
+[2026-03-16 14:42:51] payload: {'code': 'git clone https://github.com/huggingface/smolagents.git', 'type': 'cmd', 'work_dir': 'D:\\Project\\ai'}==
+[2026-03-16 14:43:31] 🔥
+[2026-03-16 14:43:44] 🚀 Native Host Started
+[2026-03-16 14:43:44] 🔥
+[2026-03-16 14:43:44] 🔥 active====== agent_execute
+[2026-03-16 14:43:44] payload: {'code': 'cd smolagents && pip install -e .', 'type': 'cmd', 'work_dir': 'D:\\Project\\ai'}==
+[2026-03-16 14:43:44] 🔥
+[2026-03-16 14:44:34] 🚀 Native Host Started
+[2026-03-16 14:44:34] 🔥
+[2026-03-16 14:44:34] 🔥 active====== agent_execute
+[2026-03-16 14:44:34] payload: {'code': 'cd smolagents && pip install -e .', 'type': 'cmd', 'work_dir': 'D:\\Project\\ai'}==
+[2026-03-16 14:44:34] 🔥
+[2026-03-16 14:47:29] 🚀 Native Host Started
+[2026-03-16 14:47:29] 🔥
+[2026-03-16 14:47:29] 🔥 active====== get_host_config
+[2026-03-16 14:47:29] 🔥
+[2026-03-16 14:47:29] 🚀 Native Host Started
+[2026-03-16 14:47:29] 🔥
+[2026-03-16 14:47:29] 🔥 active====== get_config
+[2026-03-16 14:47:29] 🚀 Native Host Started
+[2026-03-16 14:47:29] 🔥
+[2026-03-16 14:47:29] 🔥 active====== get_agent_config
+[2026-03-16 14:47:29] 🔥
+[2026-03-16 14:47:29] 🔥
+[2026-03-16 14:47:29] 🚀 Native Host Started
+[2026-03-16 14:47:29] 🔥
+[2026-03-16 14:47:29] 🔥 active====== update_host_config
+[2026-03-16 14:47:29] 🔥
+[2026-03-16 14:47:42] 🚀 Native Host Started
+[2026-03-16 14:47:42] 🔥
+[2026-03-16 14:47:42] 🔥 active====== get_config
+[2026-03-16 14:47:42] 🚀 Native Host Started
+[2026-03-16 14:47:42] 🔥
+[2026-03-16 14:47:42] 🔥 active====== get_agent_config
+[2026-03-16 14:47:42] 🔥
+[2026-03-16 14:47:42] 🚀 Native Host Started
+[2026-03-16 14:47:42] 🔥
+[2026-03-16 14:47:42] 🔥
+[2026-03-16 14:47:42] 🔥 active====== get_host_config
+[2026-03-16 14:47:42] 🔥
+[2026-03-16 14:48:01] 🚀 Native Host Started
+[2026-03-16 14:48:01] 🔥
+[2026-03-16 14:48:01] 🔥 active====== agent_execute
+[2026-03-16 14:48:01] payload: {'code': 'git clone https://github.com/huggingface/smolagents.git', 'type': 'cmd', 'work_dir': 'D:\\Project\\ai'}==
+[2026-03-16 14:48:22] 🔥
+[2026-03-16 14:48:31] 🚀 Native Host Started
+[2026-03-16 14:48:31] 🔥
+[2026-03-16 14:48:31] 🔥 active====== agent_execute
+[2026-03-16 14:48:31] payload: {'code': 'dir', 'type': 'cmd', 'work_dir': 'D:\\Project\\ai'}==
+[2026-03-16 14:48:31] 🔥
+[2026-03-16 14:48:40] 🚀 Native Host Started
+[2026-03-16 14:48:40] 🔥
+[2026-03-16 14:48:40] 🔥 active====== agent_execute
+[2026-03-16 14:48:40] payload: {'code': 'cd smolagents && dir', 'type': 'cmd', 'work_dir': 'D:\\Project\\ai'}==
+[2026-03-16 14:48:40] 🔥
+[2026-03-16 14:48:50] 🚀 Native Host Started
+[2026-03-16 14:48:50] 🔥
+[2026-03-16 14:48:50] 🔥 active====== agent_execute
+[2026-03-16 14:48:50] payload: {'code': 'dir smolagents', 'type': 'cmd', 'work_dir': 'D:\\Project\\ai'}==
+[2026-03-16 14:48:50] 🔥
+[2026-03-16 14:49:08] 🚀 Native Host Started
+[2026-03-16 14:49:08] 🔥
+[2026-03-16 14:49:08] 🔥 active====== agent_execute
+[2026-03-16 14:49:08] payload: {'code': 'pip install -e smolagents', 'type': 'cmd', 'work_dir': 'D:\\Project\\ai'}==
+[2026-03-16 14:49:09] 🔥
+[2026-03-16 14:49:16] 🚀 Native Host Started
+[2026-03-16 14:49:16] 🔥
+[2026-03-16 14:49:16] 🔥 active====== get_host_config
+[2026-03-16 14:49:16] 🔥
+[2026-03-16 14:49:16] 🚀 Native Host Started
+[2026-03-16 14:49:16] 🔥
+[2026-03-16 14:49:16] 🔥 active====== get_agent_config
+[2026-03-16 14:49:16] 🔥
+[2026-03-16 14:49:16] 🚀 Native Host Started
+[2026-03-16 14:49:16] 🔥
+[2026-03-16 14:49:16] 🔥 active====== get_config
+[2026-03-16 14:49:16] 🔥
+[2026-03-16 14:56:22] 🚀 Native Host Started
+[2026-03-16 14:56:22] 🔥
+[2026-03-16 14:56:22] 🔥 active====== get_config
+fig
+[2026-03-16 14:56:22] 🚀 Native Host Started
+[2026-03-16 14:56:22] 🔥
+[2026-03-16 14:56:22] 🔥 active====== get_agent_config
+[2026-03-16 14:56:22] 🔥
+[2026-03-16 14:56:22] 🔥
+[2026-03-16 14:56:22] 🔥
+[2026-03-16 14:56:22] 🚀 Native Host Started
+[2026-03-16 14:56:22] 🔥
+[2026-03-16 14:56:22] 🔥 active====== update_host_config
+[2026-03-16 14:56:22] 🔥
+[2026-03-16 14:56:51] 🚀 Native Host Started
+[2026-03-16 14:56:51] 🔥
+ative Host Started
+[2026-03-16 14:56:51] 🔥 active====== get_config
+[2026-03-16 14:56:51] 🔥
+[2026-03-16 14:56:51] 🔥 active====== get_host_config
+[2026-03-16 14:56:51] 🔥
+[2026-03-16 14:56:51] 🔥
+[2026-03-16 14:56:51] 🚀 Native Host Started
+[2026-03-16 14:56:51] 🔥
+[2026-03-16 14:56:51] 🔥 active====== get_agent_config
+[2026-03-16 14:56:51] 🚀 Native Host Started
+[2026-03-16 14:56:51] 🔥
+[2026-03-16 14:56:51] 🔥 active====== agent_execute
+[2026-03-16 14:56:51] payload: {'code': 'dir smolagents /ad', 'type': 'cmd', 'work_dir': 'D:\\Project\\ai'}==
+[2026-03-16 14:56:51] 🔥
+[2026-03-16 14:57:01] 🚀 Native Host Started
+[2026-03-16 14:57:01] 🚀 Native Host Started
+[2026-03-16 14:57:01] 🚀 Native Host Started
+[2026-03-16 14:57:01] 🔥
+[2026-03-16 14:57:01] 🔥
+[2026-03-16 14:57:01] 🔥 active====== get_config
+[2026-03-16 14:57:01] 🔥
+[2026-03-16 14:57:01] 🔥 active====== get_host_config
+[2026-03-16 14:57:01] 🔥 active====== get_agent_config
+[2026-03-16 14:57:01] 🔥
+[2026-03-16 14:57:01] 🔥
+[2026-03-16 14:57:01] 🔥
+[2026-03-16 14:57:54] 🚀 Native Host Started
+[2026-03-16 14:57:54] 🔥
+[2026-03-16 14:57:54] 🔥 active====== update_host_config
+[2026-03-16 14:57:54] 🔥
+[2026-03-16 14:58:21] 🚀 Native Host Started
+[2026-03-16 14:58:21] 🔥
+[2026-03-16 14:58:21] 🔥 active====== trigger_pack_code
+[2026-03-16 14:58:21] 🗑️ 已清空所有历史版本记录及物理文件。
+[2026-03-16 14:58:21] 🔥
+[2026-03-16 14:58:33] 🚀 Native Host Started
+[2026-03-16 14:58:33] 🔥
+[2026-03-16 14:58:33] 🔥 active====== get_file_content
+[2026-03-16 14:58:33] 🔥
+[2026-03-16 15:00:45] 🚀 Native Host Started
+[2026-03-16 15:00:45] 🔥
+[2026-03-16 15:00:45] 🔥 active====== get_agent_config
+[2026-03-16 15:00:45] 🚀 Native Host Started
+[2026-03-16 15:00:45] 🔥
+[2026-03-16 15:00:45] 🔥
+[2026-03-16 15:00:45] 🔥 active====== get_config
+[2026-03-16 15:00:45] 🚀 Native Host Started
+[2026-03-16 15:00:45] 🔥
+[2026-03-16 15:00:45] 🔥 active====== get_host_config
+[2026-03-16 15:00:45] 🔥
+[2026-03-16 15:00:45] 🔥
+[2026-03-16 15:00:45] 🚀 Native Host Started
+[2026-03-16 15:00:45] 🔥
+[2026-03-16 15:00:45] 🔥 active====== update_host_config
+[2026-03-16 15:00:45] 🔥
+[2026-03-16 15:00:50] 🚀 Native Host Started
+[2026-03-16 15:00:50] 🔥
+[2026-03-16 15:00:50] 🚀 Native Host Started
+[2026-03-16 15:00:50] 🚀 Native Host Started
+[2026-03-16 15:00:50] 🔥 active====== get_agent_config
+[2026-03-16 15:00:50] 🔥
+[2026-03-16 15:00:50] 🔥
+[2026-03-16 15:00:50] 🔥 active====== get_config
+[2026-03-16 15:00:50] 🔥 active====== get_host_config
+[2026-03-16 15:00:50] 🔥
+[2026-03-16 15:00:50] 🔥
+[2026-03-16 15:00:50] 🔥
+[2026-03-16 15:00:51] 🚀 Native Host Started
+[2026-03-16 15:00:51] 🔥
+[2026-03-16 15:00:51] 🔥 active====== update_host_config
+[2026-03-16 15:00:51] 🔥
+[2026-03-16 15:02:22] 🚀 Native Host Started
+[2026-03-16 15:02:22] 🔥
+[2026-03-16 15:02:22] 🔥 active====== get_host_config
+[2026-03-16 15:02:22] 🔥
+[2026-03-16 15:02:22] 🚀 Native Host Started
+[2026-03-16 15:02:22] 🔥
+[2026-03-16 15:02:22] 🔥 active====== get_agent_config
+[2026-03-16 15:02:22] 🚀 Native Host Started
+[2026-03-16 15:02:22] 🔥
+[2026-03-16 15:02:22] 🔥 active====== get_config
+[2026-03-16 15:02:22] 🔥
+[2026-03-16 15:02:22] 🔥
+[2026-03-16 15:02:23] 🚀 Native Host Started
+[2026-03-16 15:02:23] 🔥
+[2026-03-16 15:02:23] 🔥 active====== update_host_config
+[2026-03-16 15:02:23] 🔥
+[2026-03-16 15:02:25] 🚀 Native Host Started
+[2026-03-16 15:02:25] 🚀 Native Host Started
+[2026-03-16 15:02:25] 🚀 Native Host Started
+[2026-03-16 15:02:25] 🔥
+[2026-03-16 15:02:25] 🔥 active====== get_host_config
+[2026-03-16 15:02:25] 🔥
+[2026-03-16 15:02:25] 🔥 active====== get_config
+[2026-03-16 15:02:25] 🔥 active====== get_agent_config
+[2026-03-16 15:02:25] 🔥
+[2026-03-16 15:02:25] 🔥
+[2026-03-16 15:02:25] 🔥
+[2026-03-16 15:02:26] 🚀 Native Host Started
+[2026-03-16 15:02:26] 🔥
+[2026-03-16 15:02:26] 🔥 active====== update_host_config
+[2026-03-16 15:02:26] 🔥
+[2026-03-16 15:02:28] 🚀 Native Host Started
+[2026-03-16 15:02:28] 🔥
+[2026-03-16 15:02:28] 🔥 active====== trigger_save
+[2026-03-16 15:02:28] ⚠️ 用户选择直接覆盖: D:\Project\collection-of-browser-plugins\collection-of-browser-plugins\extension\js\ui\tab_agent.js
+[2026-03-16 15:02:28] ✅ 生成版本备份成功: 2026年03月16日 15:02:28，共 1 个文件。
+[2026-03-16 15:02:28] 🔥
+[2026-03-16 15:02:36] 🚀 Native Host Started
+[2026-03-16 15:02:36] 🔥
+ative Host Started
+[2026-03-16 15:02:36] 🚀 Native Host Started
+[2026-03-16 15:02:36] 🔥
+[2026-03-16 15:02:36] 🔥 active====== get_host_config
+[2026-03-16 15:02:36] 🔥 active====== get_config
+[2026-03-16 15:02:36] 🔥 active====== get_agent_config
+[2026-03-16 15:02:36] 🔥
+[2026-03-16 15:02:36] 🔥
+[2026-03-16 15:02:36] 🚀 Native Host Started
+[2026-03-16 15:02:36] 🔥
+[2026-03-16 15:02:36] 🔥 active====== update_host_config
+[2026-03-16 15:02:36] 🔥
+[2026-03-16 15:02:37] 🚀 Native Host Started
+[2026-03-16 15:02:37] 🔥
+[2026-03-16 15:02:37] 🚀 Native Host Started
+[2026-03-16 15:02:37] 🔥 active====== get_agent_config
+[2026-03-16 15:02:37] 🔥
+[2026-03-16 15:02:37] 🔥 active====== get_config
+[2026-03-16 15:02:37] 🚀 Native Host Started
+[2026-03-16 15:02:37] 🔥
+[2026-03-16 15:02:37] 🔥 active====== get_host_config
+[2026-03-16 15:02:37] 🔥
+[2026-03-16 15:02:37] 🔥
+[2026-03-16 15:02:38] 🚀 Native Host Started
+[2026-03-16 15:02:38] 🔥
+[2026-03-16 15:02:38] 🔥 active====== update_host_config
+[2026-03-16 15:02:38] 🔥
+[2026-03-16 15:02:55] 🚀 Native Host Started
+[2026-03-16 15:02:55] 🔥
+[2026-03-16 15:02:55] 🔥 active====== agent_execute
+[2026-03-16 15:02:55] payload: {'code': 'git clone https://github.com/huggingface/smolagents.git', 'type': 'cmd', 'work_dir': 'D:\\Project\\ai'}==
+[2026-03-16 15:02:58] 🔥
+[2026-03-16 15:03:05] 🚀 Native Host Started
+[2026-03-16 15:03:05] 🚀 Native Host Started
+[2026-03-16 15:03:05] 🔥
+[2026-03-16 15:03:05] 🔥
+[2026-03-16 15:03:05] 🔥 active====== get_agent_config
+[2026-03-16 15:03:05] 🔥 active====== get_host_config
+[2026-03-16 15:03:05] 🔥
+[2026-03-16 15:03:05] 🔥 active====== get_config
+[2026-03-16 15:03:05] 🔥
+[2026-03-16 15:03:05] 🔥
+[2026-03-16 15:03:05] 🔥
+[2026-03-16 15:03:06] 🚀 Native Host Started
+[2026-03-16 15:03:06] 🔥
+[2026-03-16 15:03:06] 🔥 active====== agent_execute
+[2026-03-16 15:03:06] payload: {'code': 'cd smolagents && dir', 'type': 'cmd', 'work_dir': 'D:\\Project\\ai'}==
+[2026-03-16 15:03:06] 🔥
+[2026-03-16 15:03:10] 🚀 Native Host Started
+[2026-03-16 15:03:10] 🔥
+[2026-03-16 15:03:10] 🔥
+[2026-03-16 15:03:10] 🔥 active====== get_host_config
+[2026-03-16 15:03:10] 🔥 active====== get_config
+[2026-03-16 15:03:10] 🔥 active====== get_agent_config
+[2026-03-16 15:03:10] 🔥
+[2026-03-16 15:03:10] 🔥
+[2026-03-16 15:03:10] 🔥
+[2026-03-16 15:05:40] 🚀 Native Host Started
+[2026-03-16 15:05:40] 🔥
+[2026-03-16 15:05:40] 🔥 active====== get_config
+[2026-03-16 15:05:40] 🚀 Native Host Started
+[2026-03-16 15:05:40] 🚀 Native Host Started
+[2026-03-16 15:05:40] 🔥
+[2026-03-16 15:05:40] 🔥
+[2026-03-16 15:05:40] 🔥 active====== get_host_config
+[2026-03-16 15:05:40] 🔥 active====== get_agent_config
+[2026-03-16 15:05:40] 🔥
+[2026-03-16 15:05:40] 🔥
+[2026-03-16 15:05:40] 🔥
+[2026-03-16 15:05:40] 🚀 Native Host Started
+[2026-03-16 15:05:40] 🔥
+[2026-03-16 15:05:40] 🔥 active====== update_host_config
+[2026-03-16 15:05:40] 🔥
+[2026-03-16 15:05:44] 🚀 Native Host Started
+[2026-03-16 15:05:44] 🔥
+[2026-03-16 15:05:44] 🔥 active====== get_config
+[2026-03-16 15:05:44] 🚀 Native Host Started
+[2026-03-16 15:05:44] 🔥
+[2026-03-16 15:05:44] 🔥 active====== get_agent_config
+[2026-03-16 15:05:44] 🚀 Native Host Started
+[2026-03-16 15:05:44] 🔥
+[2026-03-16 15:05:44] 🔥
+[2026-03-16 15:05:44] 🔥 active====== get_host_config
+[2026-03-16 15:05:44] 🔥
+[2026-03-16 15:05:44] 🔥
+[2026-03-16 15:05:55] 🚀 Native Host Started
+[2026-03-16 15:05:55] 🔥
+[2026-03-16 15:05:55] 🔥 active====== agent_execute
+[2026-03-16 15:05:55] payload: {'code': 'dir', 'type': 'cmd', 'work_dir': 'D:\\Project\\ai'}==
+[2026-03-16 15:05:55] 🔥
+[2026-03-16 15:08:35] 🚀 Native Host Started
+[2026-03-16 15:08:35] 🚀 Native Host Started
+[2026-03-16 15:08:35] 🔥
+[2026-03-16 15:08:35] 🔥
+[2026-03-16 15:08:35] 🔥 active====== get_host_config
+[2026-03-16 15:08:35] 🔥 active====== get_agent_config
+[2026-03-16 15:08:35] 🔥
+[2026-03-16 15:08:35] 🔥
+[2026-03-16 15:08:35] 🚀 Native Host Started
+[2026-03-16 15:08:35] 🔥
+[2026-03-16 15:08:35] 🔥 active====== get_config
+[2026-03-16 15:08:35] 🔥
+[2026-03-16 15:08:35] 🚀 Native Host Started
+[2026-03-16 15:08:35] 🔥
+[2026-03-16 15:08:35] 🔥 active====== update_host_config
+[2026-03-16 15:08:35] 🔥
+[2026-03-16 15:08:57] 🚀 Native Host Started
+[2026-03-16 15:08:57] 🚀 Native Host Started
+[2026-03-16 15:08:57] 🔥
+[2026-03-16 15:08:57] 🔥 active====== get_agent_config
+[2026-03-16 15:08:57] 🔥 active====== get_host_config
+[2026-03-16 15:08:57] 🚀 Native Host Started
+[2026-03-16 15:08:57] 🔥
+[2026-03-16 15:08:57] 🔥 active====== get_config
+[2026-03-16 15:08:57] 🔥
+[2026-03-16 15:08:57] 🔥
+[2026-03-16 15:08:57] 🔥
+[2026-03-16 15:08:59] 🚀 Native Host Started
+[2026-03-16 15:08:59] 🔥
+[2026-03-16 15:08:59] 🔥 active====== update_host_config
+[2026-03-16 15:08:59] 🔥
+[2026-03-16 15:09:00] 🚀 Native Host Started
+[2026-03-16 15:09:00] 🔥
+[2026-03-16 15:09:00] 🔥 active====== trigger_save
+[2026-03-16 15:09:00] ⚠️ 用户选择直接覆盖: D:\Project\collection-of-browser-plugins\collection-of-browser-plugins\extension\js\ui\tab_agent.js
+[2026-03-16 15:09:00] ✅ 生成版本备份成功: 2026年03月16日 15:09:00，共 1 个文件。
+[2026-03-16 15:09:00] 🔥
+[2026-03-16 15:09:29] 🚀 Native Host Started
+[2026-03-16 15:09:29] 🔥
+[2026-03-16 15:09:29] 🔥 active====== get_config
+[2026-03-16 15:09:29] 🚀 Native Host Started
+[2026-03-16 15:09:29] 🔥
+[2026-03-16 15:09:29] 🔥
+[2026-03-16 15:09:29] 🔥 active====== get_host_config
+[2026-03-16 15:09:29] 🔥 active====== get_agent_config
+[2026-03-16 15:09:29] 🔥
+[2026-03-16 15:09:29] 🔥
+[2026-03-16 15:09:29] 🔥
+[2026-03-16 15:09:29] 🚀 Native Host Started
+[2026-03-16 15:09:29] 🔥
+[2026-03-16 15:09:29] 🔥 active====== update_host_config
+[2026-03-16 15:09:29] 🔥
+[2026-03-16 15:09:32] 🚀 Native Host Started
+[2026-03-16 15:09:32] 🔥
+[2026-03-16 15:09:32] 🔥 active====== get_agent_config
+[2026-03-16 15:09:32] 🔥
+[2026-03-16 15:09:32] 🚀 Native Host Started
+[2026-03-16 15:09:32] 🚀 Native Host Started
+[2026-03-16 15:09:32] 🔥
+[2026-03-16 15:09:32] 🔥
+ctive====== get_host_config
+[2026-03-16 15:09:32] 🔥 active====== get_config
+[2026-03-16 15:09:32] 🔥
+[2026-03-16 15:09:32] 🔥
+[2026-03-16 15:09:33] 🚀 Native Host Started
+[2026-03-16 15:09:33] 🔥
+[2026-03-16 15:09:33] 🔥 active====== update_host_config
+[2026-03-16 15:09:33] 🔥
+[2026-03-16 15:09:39] 🚀 Native Host Started
+[2026-03-16 15:09:39] 🔥
+[2026-03-16 15:09:39] 🔥 active====== agent_execute
+[2026-03-16 15:09:39] payload: {'code': 'dir', 'type': 'python', 'work_dir': 'D:\\Project\\ai'}==
+[2026-03-16 15:09:39] 🔥
+[2026-03-16 15:09:45] 🚀 Native Host Started
+[2026-03-16 15:09:45] 🚀 Native Host Started
+[2026-03-16 15:09:45] 🚀 Native Host Started
+[2026-03-16 15:09:45] 🔥
+[2026-03-16 15:09:45] 🔥
+[2026-03-16 15:09:45] 🔥
+ctive====== get_agent_config
+[2026-03-16 15:09:45] 🔥 active====== get_host_config
+[2026-03-16 15:09:45] 🔥 active====== get_config
+[2026-03-16 15:09:45] 🔥
+[2026-03-16 15:09:45] 🔥
+[2026-03-16 15:09:45] 🔥
+[2026-03-16 15:09:46] 🚀 Native Host Started
+[2026-03-16 15:09:46] 🔥
+[2026-03-16 15:09:46] 🔥 active====== agent_execute
+[2026-03-16 15:09:46] payload: {'code': 'dir', 'type': 'python', 'work_dir': 'D:\\Project\\ai'}==
+[2026-03-16 15:09:46] 🔥
+[2026-03-16 15:09:51] 🚀 Native Host Started
+[2026-03-16 15:09:51] 🔥
+[2026-03-16 15:09:51] 🔥 active====== agent_execute
+[2026-03-16 15:09:51] payload: {'code': 'dir', 'type': 'python', 'work_dir': 'D:\\Project\\ai'}==
+[2026-03-16 15:09:51] 🔥
+[2026-03-16 15:12:20] 🚀 Native Host Started
+[2026-03-16 15:12:20] 🔥
+[2026-03-16 15:12:20] 🔥 active====== get_host_config
+[2026-03-16 15:12:20] 🔥
+[2026-03-16 15:12:20] 🚀 Native Host Started
+[2026-03-16 15:12:20] 🔥
+[2026-03-16 15:12:20] 🔥 active====== get_agent_config
+[2026-03-16 15:12:20] 🔥
+[2026-03-16 15:12:20] 🚀 Native Host Started
+[2026-03-16 15:12:20] 🔥
+[2026-03-16 15:12:20] 🔥 active====== get_config
+[2026-03-16 15:12:20] 🔥
+[2026-03-16 15:12:20] 🚀 Native Host Started
+[2026-03-16 15:12:20] 🔥
+[2026-03-16 15:12:20] 🔥 active====== update_host_config
+[2026-03-16 15:12:20] 🔥
+[2026-03-16 15:12:25] 🚀 Native Host Started
+[2026-03-16 15:12:25] 🚀 Native Host Started
+[2026-03-16 15:12:25] 🔥
+[2026-03-16 15:12:25] 🔥
+[2026-03-16 15:12:25] 🔥
+[2026-03-16 15:12:25] 🔥 active====== get_config
+nfig
+[2026-03-16 15:12:25] 🔥 active====== get_host_config
+[2026-03-16 15:12:25] 🔥
+[2026-03-16 15:12:25] 🔥
+[2026-03-16 15:12:25] 🔥
+[2026-03-16 15:12:37] 🚀 Native Host Started
+[2026-03-16 15:12:37] 🔥
+[2026-03-16 15:12:37] 🔥 active====== agent_execute
+[2026-03-16 15:12:37] payload: {'code': 'dir', 'type': 'cmd', 'work_dir': 'D:\\Project\\ai'}==
+[2026-03-16 15:12:37] 🔥
+[2026-03-16 15:12:44] 🚀 Native Host Started
+[2026-03-16 15:12:44] 🔥
+[2026-03-16 15:12:44] 🔥 active====== agent_execute
+[2026-03-16 15:12:44] payload: {'code': 'cd smolagents && dir', 'type': 'cmd', 'work_dir': 'D:\\Project\\ai'}==
+[2026-03-16 15:12:44] 🔥
+[2026-03-16 15:12:52] 🚀 Native Host Started
+[2026-03-16 15:12:52] 🔥
+[2026-03-16 15:12:52] 🔥 active====== agent_execute
+[2026-03-16 15:12:52] payload: {'code': 'dir examples', 'type': 'cmd', 'work_dir': 'D:\\Project\\ai'}==
+[2026-03-16 15:12:52] 🔥
+[2026-03-16 15:13:12] 🚀 Native Host Started
+[2026-03-16 15:13:12] 🔥
+[2026-03-16 15:13:12] 🔥 active====== get_host_config
+[2026-03-16 15:13:12] 🚀 Native Host Started
+[2026-03-16 15:13:12] 🔥
+[2026-03-16 15:13:12] 🔥
+[2026-03-16 15:13:12] 🚀 Native Host Started
+[2026-03-16 15:13:12] 🔥 active====== get_agent_config
+[2026-03-16 15:13:12] 🔥
+[2026-03-16 15:13:12] 🔥 active====== get_config
+[2026-03-16 15:13:12] 🔥
+[2026-03-16 15:13:12] 🔥
+[2026-03-16 15:13:23] 🚀 Native Host Started
+[2026-03-16 15:13:23] 🔥
+[2026-03-16 15:13:23] 🔥 active====== agent_execute
+[2026-03-16 15:13:23] payload: {'code': 'git clone https://github.com/huggingface/smolagents.git', 'type': 'cmd', 'work_dir': 'D:\\Project\\ai'}==
+[2026-03-16 15:13:23] 🔥
+[2026-03-16 15:13:29] 🚀 Native Host Started
+[2026-03-16 15:13:29] 🔥
+[2026-03-16 15:13:29] 🔥 active====== agent_execute
+[2026-03-16 15:13:29] payload: {'code': 'cd smolagents && pip install -e .', 'type': 'cmd', 'work_dir': 'D:\\Project\\ai'}==
+[2026-03-16 15:13:54] 🔥
+[2026-03-16 15:14:27] 🚀 Native Host Started
+[2026-03-16 15:14:27] 🔥
+[2026-03-16 15:14:27] 🔥 active====== agent_execute
+[2026-03-16 15:14:27] payload: {'code': 'cd smolagents && python -c "from smolagents import CodeAgent, DuckDuckGoSearchTool, HfApiModel; agent = CodeAgent(tools=[DuckDuckGoSearchTool()], model=HfApiModel()); agent.run(\'How many seconds would it take for a leopard at full speed to run through Pont des Arts?\')', 'type': 'cmd', 'work_dir': 'D:\\Project\\ai'}==
+[2026-03-16 15:14:28] 🔥
+[2026-03-16 15:14:44] 🚀 Native Host Started
+[2026-03-16 15:14:44] 🔥
+[2026-03-16 15:14:44] 🔥 active====== agent_execute
+[2026-03-16 15:14:44] payload: {'code': 'cd smolagents && python -c "from smolagents import CodeAgent, DuckDuckGoSearchTool, LiteLLMModel; agent = CodeAgent(tools=[DuckDuckGoSearchTool()], model=LiteLLMModel(model_id=\'gpt-4o\')); agent.run(\'How many seconds would it take for a leopard at full speed to run through Pont des Arts?\')"', 'type': 'cmd', 'work_dir': 'D:\\Project\\ai'}==
+[2026-03-16 15:14:44] 🔥
+[2026-03-16 15:14:50] 🚀 Native Host Started
+[2026-03-16 15:14:50] 🔥
+[2026-03-16 15:14:50] 🔥 active====== agent_execute
+[2026-03-16 15:14:50] payload: {'code': 'pip install duckduckgo-search', 'type': 'cmd', 'work_dir': 'D:\\Project\\ai'}==
+[2026-03-16 15:14:57] 🔥
+[2026-03-16 15:15:03] 🚀 Native Host Started
+[2026-03-16 15:15:03] 🔥
+[2026-03-16 15:15:03] 🔥 active====== agent_execute
+[2026-03-16 15:15:03] payload: {'code': 'pip install litellm', 'type': 'cmd', 'work_dir': 'D:\\Project\\ai'}==
+[2026-03-16 15:15:51] 🔥
+[2026-03-16 15:16:27] 🚀 Native Host Started
+[2026-03-16 15:16:27] 🔥
+[2026-03-16 15:16:27] 🔥 active====== agent_execute
+[2026-03-16 15:16:27] payload: {'code': 'cd smolagents && python -c "from smolagents import CodeAgent, DuckDuckGoSearchTool, LiteLLMModel; agent = CodeAgent(tools=[DuckDuckGoSearchTool()], model=LiteLLMModel(model_id=\'gpt-4o\')); agent.run(\'How many seconds would it take for a leopard at full speed to run through Pont des Arts?\')"', 'type': 'cmd', 'work_dir': 'D:\\Project\\ai'}==
+[2026-03-16 15:16:28] 🔥
+[2026-03-16 15:16:35] 🚀 Native Host Started
+[2026-03-16 15:16:35] 🔥
+[2026-03-16 15:16:35] 🔥 active====== agent_execute
+[2026-03-16 15:16:35] payload: {'code': 'pip install ddgs', 'type': 'cmd', 'work_dir': 'D:\\Project\\ai'}==
+[2026-03-16 15:16:38] 🔥
+[2026-03-16 15:18:16] 🚀 Native Host Started
+[2026-03-16 15:18:16] 🚀 Native Host Started
+[2026-03-16 15:18:16] 🚀 Native Host Started
+[2026-03-16 15:18:16] 🔥
+[2026-03-16 15:18:16] 🔥 active====== get_host_config
+[2026-03-16 15:18:16] 🔥
+ctive====== get_agent_config
+[2026-03-16 15:18:16] 🔥 active====== get_config
+[2026-03-16 15:18:16] 🔥
+[2026-03-16 15:18:16] 🔥
+[2026-03-16 15:18:16] 🔥
+[2026-03-16 15:18:16] 🚀 Native Host Started
+[2026-03-16 15:18:16] 🔥
+[2026-03-16 15:18:16] 🔥 active====== update_host_config
+[2026-03-16 15:18:16] 🔥
+[2026-03-16 15:18:21] 🚀 Native Host Started
+[2026-03-16 15:18:21] 🚀 Native Host Started
+[2026-03-16 15:18:21] 🚀 Native Host Started
+[2026-03-16 15:18:21] 🔥
+[2026-03-16 15:18:21] 🔥
+[2026-03-16 15:18:21] 🔥
+[2026-03-16 15:18:21] 🔥 active====== get_host_config
+[2026-03-16 15:18:21] 🔥 active====== get_config
+[2026-03-16 15:18:21] 🔥 active====== get_agent_config
+[2026-03-16 15:18:21] 🔥
+[2026-03-16 15:18:21] 🔥
+[2026-03-16 15:18:21] 🔥
+[2026-03-16 15:18:25] 🚀 Native Host Started
+[2026-03-16 15:18:25] 🔥
+[2026-03-16 15:18:25] 🔥 active====== agent_execute
+[2026-03-16 15:18:25] payload: {'code': 'cd smolagents && python -c "from smolagents import CodeAgent, DuckDuckGoSearchTool, LiteLLMModel; agent = CodeAgent(tools=[DuckDuckGoSearchTool()], model=LiteLLMModel(model_id=\'gpt-4o\')); agent.run(\'How many seconds would it take for a leopard at full speed to run through Pont des Arts?\')"', 'type': 'python', 'work_dir': 'D:\\Project\\ai'}==
+[2026-03-16 15:18:25] 🔥
+[2026-03-16 15:18:57] 🚀 Native Host Started
+[2026-03-16 15:18:57] 🔥
+[2026-03-16 15:18:57] 🔥 active====== agent_execute
+[2026-03-16 15:18:57] payload: {'code': 'python -c "from smolagents import CodeAgent, DuckDuckGoSearchTool, LiteLLMModel; agent = CodeAgent(tools=[DuckDuckGoSearchTool()], model=LiteLLMModel(model_id=\'gpt-4o\')); agent.run(\'How many seconds would it take for a leopard at full speed to run through Pont des Arts?\')"', 'type': 'python', 'work_dir': 'D:\\Project\\ai'}==
+[2026-03-16 15:18:57] 🔥
+[2026-03-16 15:19:10] 🚀 Native Host Started
+[2026-03-16 15:19:10] 🔥
+[2026-03-16 15:19:10] 🔥 active====== agent_execute
+[2026-03-16 15:19:10] payload: {'code': 'python -c "from smolagents import CodeAgent, DuckDuckGoSearchTool, LiteLLMModel; agent = CodeAgent(tools=[DuckDuckGoSearchTool()], model=LiteLLMModel(model_id=\'gpt-4o\')); agent.run(\'How many seconds would it take for a leopard at full speed to run through Pont des Arts?\')"', 'type': 'cmd', 'work_dir': 'D:\\Project\\ai'}==
+[2026-03-16 15:19:13] 🔥
+[2026-03-16 15:19:34] 🚀 Native Host Started
+[2026-03-16 15:19:34] 🔥
+[2026-03-16 15:19:34] 🔥 active====== get_host_config
+[2026-03-16 15:19:34] 🔥
+[2026-03-16 15:19:34] 🚀 Native Host Started
+[2026-03-16 15:19:34] 🔥
+[2026-03-16 15:19:34] 🔥 active====== get_agent_config
+[2026-03-16 15:19:34] 🚀 Native Host Started
+[2026-03-16 15:19:34] 🔥
+[2026-03-16 15:19:34] 🔥 active====== get_config
+[2026-03-16 15:19:34] 🔥
+[2026-03-16 15:19:34] 🔥
